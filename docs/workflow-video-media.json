@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "path": "docs/recordings/dxf-upload-to-fix.mp4",
+    "filename": "dxf-upload-to-fix.mp4",
+    "duration_seconds": 31.8,
+    "size_bytes": 588657,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1280,
+      "height": 800,
+      "pixel_format": "yuv420p",
+      "frame_rate_fps": 25.0
+    },
+    "audio_present": false
+  },
+  "trim": {
+    "start_seconds": 1.8,
+    "duration_seconds": 30.0,
+    "source_end_seconds": 31.8,
+    "method": "FFmpeg input seek (-ss 1.8) with exact 30.000-second output window; no retiming."
+  },
+  "output": {
+    "path": "client/public/videos/anumati-workflow-30s.mp4",
+    "filename": "anumati-workflow-30s.mp4",
+    "duration_seconds": 30.0,
+    "size_bytes": 947557,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "profile": "High",
+    "width": 1280,
+    "height": 800,
+    "pixel_format": "yuv420p",
+    "frame_rate_fps": 25.0,
+    "frame_count": 750,
+    "audio_present": true,
+    "silent": false,
+    "faststart": true,
+    "audio_codec": "aac"
+  },
+  "poster": {
+    "path": "client/public/videos/anumati-workflow-poster.jpg",
+    "source_time_seconds": 5.8,
+    "output_time_seconds": 4.0,
+    "description": "First stable review frame with the uploaded drawing visible after the loading state.",
+    "width": 1280,
+    "height": 800
+  },
+  "captions": {
+    "path": "client/public/videos/anumati-workflow-en.vtt",
+    "language": "en",
+    "format": "WebVTT",
+    "cue_count": 6,
+    "basis": "Final narrated script, six timed cues aligned to actual video actions."
+  },
+  "chapters": {
+    "upload": {
+      "start_seconds": 3.6,
+      "timestamp": "00:03.600",
+      "note": "Uploaded drawing becomes visible in the review view."
+    },
+    "review_rear_fail": {
+      "start_seconds": 17.35,
+      "timestamp": "00:17.350",
+      "note": "Rear setback failure is visible: 1.15 m measured vs 1.50 m allowed."
+    },
+    "fix_recheck": {
+      "start_seconds": 19.6,
+      "timestamp": "00:19.600",
+      "note": "Plan inputs show the numeric correction workflow; rear setback is changed to 1.50 m and saved."
+    },
+    "pass": {
+      "start_seconds": 28.0,
+      "timestamp": "00:28.000",
+      "note": "Final findings state shows 7 passes and 0 failures."
+    }
+  },
+  "actual_workflow": [
+    "Project loads into the Anumati DXF review workspace and the uploaded drawing is visible.",
+    "The Checks view initially shows no check results returned.",
+    "The recorded findings show Rear setback failed at 1.15 m measured versus 1.50 m allowed.",
+    "The Plan inputs form changes Rear setback from 1.15 m to 1.50 m and saves plan data.",
+    "The final refreshed findings state shows 7 total findings, 7 pass, 0 warning, and 0 fail."
+  ],
+  "limitations": [
+    "The correction is a numeric plan-input fix; the recording does not edit CAD/DXF geometry.",
+    "The final result is a sample precheck/demo state, not an approval, submission, or permitting decision."
+  ],
+  "verification": {
+    "representative_output_seconds": [
+      0.0,
+      4.0,
+      12.4,
+      15.8,
+      19.3,
+      21.8,
+      25.8,
+      28.0,
+      29.9
+    ],
+    "retained_states": [
+      "uploaded_drawing",
+      "rear_setback_failure",
+      "numeric_plan_fix",
+      "final_pass"
+    ],
+    "source_frame_rate_fps": 25.0,
+    "output_frame_rate_fps": 25.0
+  },
+  "trim_start_seconds": 1.8,
+  "duration_seconds": 30.0,
+  "size_bytes": 947557,
+  "codecs": {
+    "video": "h264",
+    "pixel_format": "yuv420p",
+    "audio": "aac",
+    "container": "mp4"
+  },
+  "narration": {
+    "voice": "Charon",
+    "language": "en-US",
+    "start_muted": true,
+    "failure_seconds": 17.35,
+    "fix_seconds": 19.6,
+    "pass_seconds": 28.05
+  },
+  "watermark": {
+    "text": "mydesignnexus",
+    "credit": "Designed and developed by https://www.mydesignnexus.in/",
+    "persistent": true
+  },
+  "audio_headroom": "Final audio gain 0.85; no timing or video change."
+}

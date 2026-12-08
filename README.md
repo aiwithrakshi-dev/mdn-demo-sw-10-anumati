@@ -6,9 +6,10 @@
 |---|---|
 | Demo number | MDN-DEMO-SW-10 |
 | Live demo | https://anumati-hhanfpdx.manus.space/ |
-| Prompt | https://drive.google.com/file/d/1dqWMTVYL7sQBPctGcqf_MWauYa99FVo9/view?usp=sharing |
+| Source archive | https://drive.google.com/file/d/1yFYrjJb8MpeeJoMeVtR2KDsGPKPRGWfs/view |
 | Platform | manus.im |
 | Developer | Rakshith |
 | Licence | [MIT](LICENSE) |
 
-> **Source pending.** The Source Code Link in the project register points to the Pattidesk (MDN-DEMO-SW-09) archive, so no source has been added here yet.
+
+> **Note.** This repository currently holds the Anumati demo videos and documentation from the supplied archive. The application source code was not in that archive.

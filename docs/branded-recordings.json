@@ -1,0 +1,122 @@
+{
+  "run_at": "2026-12-04T05:21:18.520454+00:00",
+  "voice": "Charon",
+  "language": "en-US",
+  "clips": [
+    [
+      "voice-intro.wav",
+      0.1,
+      3.5
+    ],
+    [
+      "voice-upload.wav",
+      3.65,
+      8.15
+    ],
+    [
+      "voice-check.wav",
+      11.85,
+      4.05
+    ],
+    [
+      "voice-fail.wav",
+      17.35,
+      2.2
+    ],
+    [
+      "voice-fix.wav",
+      19.6,
+      8.4
+    ],
+    [
+      "voice-pass-short.wav",
+      28.05,
+      1.95
+    ]
+  ],
+  "recordings": [
+    {
+      "path": "client/public/videos/anumati-workflow-30s.mp4",
+      "duration_seconds": 30.0,
+      "bytes": 947557,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/dxf-upload-to-fix.mp4",
+      "duration_seconds": 31.8,
+      "bytes": 978859,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/dxf-upload-to-fix.webm",
+      "duration_seconds": 31.808,
+      "bytes": 1502125,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/marketing-walkthrough.mp4",
+      "duration_seconds": 9.32,
+      "bytes": 538564,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/marketing-walkthrough.webm",
+      "duration_seconds": 9.328,
+      "bytes": 686960,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/page@23c3d9ee41637a8939c365ec2e416fea.webm",
+      "duration_seconds": 9.328,
+      "bytes": 686960,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/page@46a108ff1a477289ae280c74994de1f7.webm",
+      "duration_seconds": 32.44,
+      "bytes": 1459717,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/page@4d909c6eec831f4ca117ef9d243414da.webm",
+      "duration_seconds": 8.208,
+      "bytes": 592963,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/page@50f6db2ccecaa2096a8f72280c4cabac.webm",
+      "duration_seconds": 4.488,
+      "bytes": 148460,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    },
+    {
+      "path": "docs/recordings/page@9f1a43ce93ede047fe6c82bd2613740b.webm",
+      "duration_seconds": 31.808,
+      "bytes": 1502125,
+      "audio_present": true,
+      "watermark": "mydesignnexus",
+      "credit_url": "https://www.mydesignnexus.in/"
+    }
+  ],
+  "originals_preserved_outside_codebase": "/home/ubuntu/anumati-media-originals",
+  "note": "Aligned to visible source actions; numeric plan correction, not CAD geometry editing. Short abandoned recorder fragments have no invented feature narration.",
+  "audio_headroom": "Final audio gain 0.85; no timing or video change."
+}

@@ -1,0 +1,16 @@
+{
+  "runAt": "2026-12-03T14:32:46.338Z",
+  "projectId": "5e4dfd77-4d41-47c4-9d24-440305f738c5",
+  "pageErrors": [],
+  "recordings": [
+    {
+      "file": "dxf-upload-to-fix.webm",
+      "scope": "Actual DXF upload, check failure, numeric correction and passing rear setback"
+    },
+    {
+      "file": "marketing-walkthrough.webm",
+      "scope": "Implemented /about page only; the requested full scroll story is not implemented"
+    }
+  ],
+  "current_export_notice": "Current videos have permanent mydesignnexus/URL watermarks and narration. Earlier silent export fields describe original capture provenance, not current files; see docs/branded-recordings.json."
+}

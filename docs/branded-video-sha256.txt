@@ -1,0 +1,2 @@
+52789d0e49d4603701ad87c741caf2dce83937cac29f187bbd0f30d1df0930f9  client/public/videos/anumati-feature-tour.mp4
+1791d2eab46fa09c02a92377ea00c26896b70890e3ca6407fdc593e8660509f4  client/public/videos/anumati-workflow-30s.mp4

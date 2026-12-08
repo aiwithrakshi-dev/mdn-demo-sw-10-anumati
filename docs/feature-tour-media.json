@@ -1,0 +1,238 @@
+{
+  "runAt": "2026-12-04T05:19:35.472Z",
+  "projectId": "51a7cc50-5bc1-4bd7-afce-0169eae93919",
+  "reportId": "28d2da5d-d4a5-4e0a-9498-f150e0f91194",
+  "chapters": [
+    {
+      "id": "dashboard",
+      "start": 0,
+      "duration": 11.84,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-dashboard.wav",
+      "audioDuration": 11.04,
+      "shots": [
+        {
+          "route": "/",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/dashboard-0.webm",
+          "seconds": 5,
+          "chapterStart": 0
+        },
+        {
+          "route": "/app",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/dashboard-1.webm",
+          "seconds": 6.84,
+          "chapterStart": 5
+        }
+      ],
+      "transcript": "Anumati, designed and developed by My Design Nexus. The landing page opens first. Try the demo to see an overview of projects, checks and work needing attention."
+    },
+    {
+      "id": "projects",
+      "start": 11.84,
+      "duration": 10.64,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-projects.wav",
+      "audioDuration": 9.8,
+      "shots": [
+        {
+          "route": "/app/projects",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/projects-0.webm",
+          "seconds": 4,
+          "chapterStart": 0
+        },
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=overview",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/projects-1.webm",
+          "seconds": 6.640000000000001,
+          "chapterStart": 4
+        }
+      ],
+      "transcript": "Projects are grouped within each practice. Search and open a project to review its site facts and pinned sample rule pack. Sign in with a permitted role to make changes."
+    },
+    {
+      "id": "drawings",
+      "start": 22.48,
+      "duration": 16.56,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-drawings.wav",
+      "audioDuration": 15.76,
+      "shots": [
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=drawings",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/drawings-0.webm",
+          "seconds": 8,
+          "chapterStart": 0
+        },
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=plan",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/drawings-1.webm",
+          "seconds": 8.559999999999999,
+          "chapterStart": 8
+        }
+      ],
+      "transcript": "Upload a closed-polyline DXF drawing to read areas and setbacks. The viewer is a schematic, not an editable CAD drawing. Plan data lets an authorized user enter or correct numeric values. PDF calibration and tracing are not implemented."
+    },
+    {
+      "id": "checks",
+      "start": 39.04,
+      "duration": 14.8,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-checks.wav",
+      "audioDuration": 14,
+      "shots": [
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=checks",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/checks-0.webm",
+          "seconds": 14.8,
+          "chapterStart": 0
+        }
+      ],
+      "transcript": "Run deterministic checks against the pinned sample pack. Findings show the measured value, required limit, clause and correction. This build checks seven rule categories. A passing pre-check is never authority approval."
+    },
+    {
+      "id": "envelope",
+      "start": 53.84,
+      "duration": 11.4,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-envelope.wav",
+      "audioDuration": 10.6,
+      "shots": [
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=envelope",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/envelope-0.webm",
+          "seconds": 11.4,
+          "chapterStart": 0
+        }
+      ],
+      "transcript": "The Envelope tab visualizes aggregate plan values in an illustrative model, with camera controls and a two-dimensional fallback. It does not render the original DXF polygons."
+    },
+    {
+      "id": "documents",
+      "start": 65.24000000000001,
+      "duration": 12.8,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-documents.wav",
+      "audioDuration": 12,
+      "shots": [
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=documents",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/documents-0.webm",
+          "seconds": 12.8,
+          "chapterStart": 0
+        }
+      ],
+      "transcript": "The Documents tab lists required evidence and its status. Authorized users upload genuine files to private storage and record expiry dates. Missing required documents prevent readiness."
+    },
+    {
+      "id": "reports",
+      "start": 78.04,
+      "duration": 13.4,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-reports.wav",
+      "audioDuration": 12.6,
+      "shots": [
+        {
+          "route": "/app/reports/28d2da5d-d4a5-4e0a-9498-f150e0f91194",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/reports-0.webm",
+          "seconds": 8,
+          "chapterStart": 0
+        },
+        {
+          "route": "/r/anumati-demo-share-2026",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/reports-1.webm",
+          "seconds": 5.4,
+          "chapterStart": 8
+        }
+      ],
+      "transcript": "Reports summarize the check and its sample pack. Generate a PDF, approve it for sharing, and create an expiring private link. A client can open the shared report without an account. The share link can be revoked."
+    },
+    {
+      "id": "rules",
+      "start": 91.44000000000001,
+      "duration": 17.12,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-rules.wav",
+      "audioDuration": 16.32,
+      "shots": [
+        {
+          "route": "/app/rule-packs",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/rules-0.webm",
+          "seconds": 6,
+          "chapterStart": 0
+        },
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=submission",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/rules-1.webm",
+          "seconds": 11.120000000000001,
+          "chapterStart": 6
+        }
+      ],
+      "transcript": "Rule packs display their jurisdiction, status and version. These are illustrative sample values, not current legal advice. Submission records are simulated; nothing goes to a real government portal. Full pack editing, publishing and revision comparison remain incomplete."
+    },
+    {
+      "id": "settings",
+      "start": 108.56000000000002,
+      "duration": 17.96,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-settings.wav",
+      "audioDuration": 17.12,
+      "shots": [
+        {
+          "route": "/app/activity",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/settings-0.webm",
+          "seconds": 4,
+          "chapterStart": 0
+        },
+        {
+          "route": "/app/settings",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/settings-1.webm",
+          "seconds": 5,
+          "chapterStart": 4
+        },
+        {
+          "route": "/login",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/settings-2.webm",
+          "seconds": 8.96,
+          "chapterStart": 9
+        }
+      ],
+      "transcript": "Activity and settings help you review workspace history and preferences. Switch display units or theme. Email and password sign-in controls access to your practice. Password reset is available in demo mode. Team invitations and production email delivery are not implemented."
+    },
+    {
+      "id": "limits",
+      "start": 126.52000000000001,
+      "duration": 18.2,
+      "audio": "/home/ubuntu/anumati/docs/media-work/tour-limits.wav",
+      "audioDuration": 17.4,
+      "shots": [
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=revisions",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/limits-0.webm",
+          "seconds": 4,
+          "chapterStart": 0
+        },
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=queries",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/limits-1.webm",
+          "seconds": 4,
+          "chapterStart": 4
+        },
+        {
+          "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=deviation",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/limits-2.webm",
+          "seconds": 4,
+          "chapterStart": 8
+        },
+        {
+          "route": "/",
+          "source": "/home/ubuntu/anumati/docs/media-work/tour-raw/limits-3.webm",
+          "seconds": 6.199999999999999,
+          "chapterStart": 12
+        }
+      ],
+      "transcript": "Revisions, queries and deviation screens do not yet provide the complete production workflows. This is a functional demonstration, not a finished permitting system. Verify sample bylaws independently. The authority makes the final decision. Designed and developed by My Design Nexus."
+    }
+  ],
+  "duration": 144.72,
+  "output": "client/public/videos/anumati-feature-tour.mp4",
+  "actualDuration": 144.762667,
+  "bytes": 4537882,
+  "voice": "Charon",
+  "language": "en-US",
+  "audio": "AAC",
+  "watermark": "mydesignnexus",
+  "creditUrl": "https://www.mydesignnexus.in/",
+  "captureScope": "Read-only guided tour of real implemented UI and honest remaining limitations; upload/fix action is in the separate 30-second recording.",
+  "audio_headroom": "Final audio gain 0.85; no timing or video change."
+}
