@@ -1,0 +1,103 @@
+[
+  {
+    "name": "landing-hero",
+    "theme": "light",
+    "path": "/about",
+    "errors": []
+  },
+  {
+    "name": "dashboard",
+    "theme": "light",
+    "path": "/",
+    "errors": []
+  },
+  {
+    "name": "drawing-viewer",
+    "theme": "light",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=drawings",
+    "errors": []
+  },
+  {
+    "name": "findings",
+    "theme": "light",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=checks",
+    "errors": []
+  },
+  {
+    "name": "checklist",
+    "theme": "light",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=documents",
+    "errors": []
+  },
+  {
+    "name": "envelope-fallback",
+    "theme": "light",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=envelope",
+    "errors": []
+  },
+  {
+    "name": "report",
+    "theme": "light",
+    "path": "/app/reports/c5e143dd-01b4-485e-81d9-2f47f580e8a1",
+    "errors": []
+  },
+  {
+    "name": "design-system",
+    "theme": "light",
+    "path": "/app/design-system",
+    "errors": []
+  },
+  {
+    "name": "landing-hero",
+    "theme": "dark",
+    "path": "/about",
+    "errors": []
+  },
+  {
+    "name": "dashboard",
+    "theme": "dark",
+    "path": "/",
+    "errors": []
+  },
+  {
+    "name": "drawing-viewer",
+    "theme": "dark",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=drawings",
+    "errors": []
+  },
+  {
+    "name": "findings",
+    "theme": "dark",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=checks",
+    "errors": []
+  },
+  {
+    "name": "checklist",
+    "theme": "dark",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=documents",
+    "errors": []
+  },
+  {
+    "name": "envelope-fallback",
+    "theme": "dark",
+    "path": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=envelope",
+    "errors": []
+  },
+  {
+    "name": "report",
+    "theme": "dark",
+    "path": "/app/reports/c5e143dd-01b4-485e-81d9-2f47f580e8a1",
+    "errors": []
+  },
+  {
+    "name": "design-system",
+    "theme": "dark",
+    "path": "/app/design-system",
+    "errors": []
+  },
+  {
+    "name": "3D WebGL and camera controls",
+    "errors": [],
+    "canvas": 1
+  }
+]

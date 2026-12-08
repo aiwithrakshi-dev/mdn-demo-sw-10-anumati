@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Demo login owner@rangoli.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Rangoli Architects",
+      "projects": 34
+    }
+  },
+  {
+    "name": "Demo login architect@rangoli.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Rangoli Architects",
+      "projects": 34
+    }
+  },
+  {
+    "name": "Demo login drafter@rangoli.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Rangoli Architects",
+      "projects": 34
+    }
+  },
+  {
+    "name": "Demo login reviewer@rangoli.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Rangoli Architects",
+      "projects": 34
+    }
+  },
+  {
+    "name": "Demo login owner@kalasa.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Kalasa Consultants",
+      "projects": 18
+    }
+  },
+  {
+    "name": "Demo login owner@nirmaan.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Nirmaan Builders",
+      "projects": 9
+    }
+  },
+  {
+    "name": "Demo login admin@anumati.demo",
+    "pass": true,
+    "detail": {
+      "workspace": "Rangoli Architects",
+      "projects": 34
+    }
+  },
+  {
+    "name": "Invalid password rejected",
+    "pass": true
+  },
+  {
+    "name": "Public writes require authentication",
+    "pass": true
+  },
+  {
+    "name": "Dashboard project navigation and command menu",
+    "pass": true
+  },
+  {
+    "name": "Phone navigation and theme toggle",
+    "pass": true
+  },
+  {
+    "name": "Public share routes the real token and opens its PDF on a phone",
+    "pass": true
+  }
+]

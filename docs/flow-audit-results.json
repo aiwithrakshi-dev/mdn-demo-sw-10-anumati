@@ -1,0 +1,109 @@
+{
+  "runAt": "2026-12-03T14:23:56.136Z",
+  "auditAccount": "audit-mx7n9k3s@example.demo",
+  "projectId": "bf3230df-af54-4e7e-85c7-1e29e2d80295",
+  "reportId": "e695e69e-24e8-4265-9837-a3724cba3047",
+  "sharePath": "/r/H5_fOYQfSeeZSvtifmcDjM46RNCe967Ma7vVzoDo82o",
+  "shareRevoked": true,
+  "results": [
+    {
+      "name": "New firm signup creates authenticated owner",
+      "pass": true,
+      "detail": {
+        "email": "audit-mx7n9k3s@example.demo",
+        "org": "871e4b16-9137-4681-8a86-111c7e2d70f1"
+      }
+    },
+    {
+      "name": "Project create persists display-unit values",
+      "pass": true,
+      "detail": {
+        "projectId": "bf3230df-af54-4e7e-85c7-1e29e2d80295"
+      }
+    },
+    {
+      "name": "Invalid numeric plan is rejected",
+      "pass": true
+    },
+    {
+      "name": "Real DXF multipart import computes geometry",
+      "pass": true,
+      "detail": {
+        "plan": {
+          "plotArea": 111.484,
+          "groundFootprint": 49.41,
+          "totalArea": 90.668,
+          "rearSetback": 1.15,
+          "frontSetback": 3,
+          "leftSetback": 1.5,
+          "rightSetback": 1.5,
+          "height": 9,
+          "floors": 2,
+          "parking": 1,
+          "rwh": 5000
+        }
+      }
+    },
+    {
+      "name": "Deterministic check is repeatable and rear setback fails",
+      "pass": true,
+      "detail": {
+        "durationMs": 3492,
+        "findings": 7
+      }
+    },
+    {
+      "name": "Plan correction survives reload and rear setback passes",
+      "pass": true,
+      "detail": {
+        "revision": 3
+      }
+    },
+    {
+      "name": "Report persists and requires explicit approval before sharing",
+      "pass": true,
+      "detail": {
+        "reportId": "e695e69e-24e8-4265-9837-a3724cba3047",
+        "sharePath": "/r/H5_fOYQfSeeZSvtifmcDjM46RNCe967Ma7vVzoDo82o"
+      }
+    },
+    {
+      "name": "Private report link exposes only report-scoped findings",
+      "pass": true
+    },
+    {
+      "name": "Report PDF opens through authenticated route",
+      "pass": true
+    },
+    {
+      "name": "Other organisation cannot read or mutate audit project",
+      "pass": true
+    },
+    {
+      "name": "Fresh session reads persisted project and report",
+      "pass": true
+    },
+    {
+      "name": "Genuine PDF upload persists privately and bytes can be reopened",
+      "pass": true,
+      "detail": {
+        "documentId": "443a7fd3-f212-4e8c-b11a-b03f9ec73a2a"
+      }
+    },
+    {
+      "name": "Disguised PDF upload is rejected before storage",
+      "pass": true
+    },
+    {
+      "name": "Report link revocation stops anonymous JSON and PDF",
+      "pass": true
+    },
+    {
+      "name": "Password reset is single-use and revokes existing sessions",
+      "pass": true,
+      "detail": {
+        "singleUse": true
+      }
+    }
+  ]
+}

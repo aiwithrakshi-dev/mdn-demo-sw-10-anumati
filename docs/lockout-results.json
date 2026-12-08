@@ -1,0 +1,23 @@
+{
+  "runAt": "2026-12-03T14:38:52.783Z",
+  "account": "lockout-1796308724194@example.demo",
+  "statuses": [
+    401,
+    401,
+    401,
+    401,
+    401,
+    401
+  ],
+  "messages": [
+    "Email or password is incorrect.",
+    "Email or password is incorrect.",
+    "Email or password is incorrect.",
+    "Email or password is incorrect.",
+    "Too many failed attempts. This account is locked for 15 minutes.",
+    "This account is temporarily locked. Try again in 15 minutes."
+  ],
+  "validPasswordWhileLocked": 401,
+  "pass": true,
+  "scope": "Six incorrect attempts on a new sacrificial account; sixth returns401 with a locked-account message, and a correct password is also rejected while locked. Fifteen-minute duration is source-inspected, not elapsed-time tested."
+}

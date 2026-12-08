@@ -1,0 +1,61 @@
+{
+  "runAt": "2026-12-03T16:40:51.343Z",
+  "results": [
+    {
+      "name": "1440: root renders landing and internal video without workspace fetch",
+      "pass": true
+    },
+    {
+      "name": "1440: legacy about redirects to canonical landing",
+      "pass": true
+    },
+    {
+      "name": "1440: demo enters dashboard and home returns to landing",
+      "pass": true
+    },
+    {
+      "name": "1440: sample-plan link opens projects",
+      "pass": true
+    },
+    {
+      "name": "1440: direct dashboard route survives refresh",
+      "pass": true
+    },
+    {
+      "name": "1440: sign-in enters app but authenticated root remains landing",
+      "pass": true
+    },
+    {
+      "name": "1440: no runtime page errors",
+      "pass": true
+    },
+    {
+      "name": "390: root renders landing and internal video without workspace fetch",
+      "pass": true
+    },
+    {
+      "name": "390: legacy about redirects to canonical landing",
+      "pass": true
+    },
+    {
+      "name": "390: demo enters dashboard and home returns to landing",
+      "pass": true
+    },
+    {
+      "name": "390: sample-plan link opens projects",
+      "pass": true
+    },
+    {
+      "name": "390: direct dashboard route survives refresh",
+      "pass": true
+    },
+    {
+      "name": "390: sign-in enters app but authenticated root remains landing",
+      "pass": true
+    },
+    {
+      "name": "390: no runtime page errors",
+      "pass": true
+    }
+  ]
+}

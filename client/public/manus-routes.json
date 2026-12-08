@@ -1,0 +1,72 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Anumati — permit pre-check copilot"
+    },
+    {
+      "path": "/login",
+      "title": "Sign in"
+    },
+    {
+      "path": "/signup",
+      "title": "Create workspace"
+    },
+    {
+      "path": "/about",
+      "title": "Landing page redirect"
+    },
+    {
+      "path": "/app",
+      "title": "Dashboard"
+    },
+    {
+      "path": "/app/projects",
+      "title": "Projects"
+    },
+    {
+      "path": "/app/projects/:id",
+      "title": "Project workspace"
+    },
+    {
+      "path": "/app/checks",
+      "title": "Checks"
+    },
+    {
+      "path": "/app/reports",
+      "title": "Reports"
+    },
+    {
+      "path": "/app/rule-packs",
+      "title": "Rule packs"
+    },
+    {
+      "path": "/app/settings",
+      "title": "Settings"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Activity"
+    },
+    {
+      "path": "/app/design-system",
+      "title": "Design system"
+    },
+    {
+      "path": "/r/:token",
+      "title": "Shared report"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Password reset"
+    },
+    {
+      "path": "/reset-password",
+      "title": "Choose a new password"
+    },
+    {
+      "path": "/app/reports/:id",
+      "title": "Report review"
+    }
+  ]
+}

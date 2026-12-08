@@ -1,0 +1,27 @@
+{
+  "runAt": "2026-12-03T14:28:51.102Z",
+  "note": "Run after managed runtime generation 3 restarted; audit data created during generation 2.",
+  "projectId": "bf3230df-af54-4e7e-85c7-1e29e2d80295",
+  "results": [
+    {
+      "name": "Fresh login after managed server restart",
+      "pass": true
+    },
+    {
+      "name": "Project correction, revisions and report persist after restart",
+      "pass": true
+    },
+    {
+      "name": "Private report PDF remains readable after restart",
+      "pass": true
+    },
+    {
+      "name": "Uploaded private checklist PDF remains readable after restart",
+      "pass": true
+    },
+    {
+      "name": "Revoked report link remains revoked after restart",
+      "pass": true
+    }
+  ]
+}

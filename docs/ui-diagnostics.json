@@ -1,0 +1,98 @@
+[
+  {
+    "route": "/",
+    "width": 768,
+    "violations": [
+      {
+        "id": "link-name",
+        "nodes": [
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:319\" class=\"nav-item active\" href=\"/app\" data-discover=\"true\">",
+            "target": [
+              ".active"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          },
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:319\" class=\"nav-item \" href=\"/app/projects\" data-discover=\"true\">",
+            "target": [
+              ".nav-item[href$=\"projects\"][data-loc=\"client/src/App.tsx:319\"]"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          },
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:319\" class=\"nav-item \" href=\"/app/checks\" data-discover=\"true\">",
+            "target": [
+              ".nav-item[href$=\"checks\"][data-loc=\"client/src/App.tsx:319\"]"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          },
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:319\" class=\"nav-item \" href=\"/app/reports\" data-discover=\"true\">",
+            "target": [
+              "a[href$=\"reports\"]"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          },
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:319\" class=\"nav-item \" href=\"/app/rule-packs\" data-discover=\"true\">",
+            "target": [
+              "a[href$=\"rule-packs\"]"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          },
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:334\" class=\"nav-item\" href=\"/app/activity\" data-discover=\"true\">",
+            "target": [
+              "a[data-loc=\"client/src/App.tsx:334\"]"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          },
+          {
+            "html": "<a data-loc=\"client/src/App.tsx:338\" class=\"nav-item\" href=\"/app/settings\" data-discover=\"true\">",
+            "target": [
+              "a[data-loc=\"client/src/App.tsx:338\"]"
+            ],
+            "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=drawings",
+    "width": 1440,
+    "violations": [
+      {
+        "id": "label",
+        "nodes": [
+          {
+            "html": "<input data-loc=\"client/src/pages/ProjectWorkspace.tsx:1113\" class=\"workspace-visually-hidden\" accept=\".dxf\" type=\"file\">",
+            "target": [
+              "input"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/app/projects/51a7cc50-5bc1-4bd7-afce-0169eae93919?tab=revisions",
+    "width": 360,
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "nodes": [
+          {
+            "html": "<div data-loc=\"client/src/pages/ProjectWorkspace.tsx:2007\" class=\"panel table-wrap\">",
+            "target": [
+              ".panel"
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ]
+  }
+]

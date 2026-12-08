@@ -1,0 +1,101 @@
+[
+  {
+    "file": "client/public/videos/anumati-workflow-30s.mp4",
+    "seconds": 30.037,
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "bytes": 947557
+  },
+  {
+    "file": "client/public/videos/anumati-feature-tour.mp4",
+    "seconds": 144.781,
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "bytes": 4537882
+  },
+  {
+    "file": "docs/recordings/dxf-upload-to-fix.mp4",
+    "seconds": 31.829,
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "bytes": 978859
+  },
+  {
+    "file": "docs/recordings/marketing-walkthrough.mp4",
+    "seconds": 9.344,
+    "codecs": [
+      "h264",
+      "aac"
+    ],
+    "bytes": 538564
+  },
+  {
+    "file": "docs/recordings/page@50f6db2ccecaa2096a8f72280c4cabac.webm",
+    "seconds": 4.495,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 148460
+  },
+  {
+    "file": "docs/recordings/page@46a108ff1a477289ae280c74994de1f7.webm",
+    "seconds": 32.447,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 1459717
+  },
+  {
+    "file": "docs/recordings/dxf-upload-to-fix.webm",
+    "seconds": 31.815,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 1502125
+  },
+  {
+    "file": "docs/recordings/page@4d909c6eec831f4ca117ef9d243414da.webm",
+    "seconds": 8.215,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 592963
+  },
+  {
+    "file": "docs/recordings/marketing-walkthrough.webm",
+    "seconds": 9.335,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 686960
+  },
+  {
+    "file": "docs/recordings/page@9f1a43ce93ede047fe6c82bd2613740b.webm",
+    "seconds": 31.815,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 1502125
+  },
+  {
+    "file": "docs/recordings/page@23c3d9ee41637a8939c365ec2e416fea.webm",
+    "seconds": 9.335,
+    "codecs": [
+      "vp9",
+      "opus"
+    ],
+    "bytes": 686960
+  }
+]

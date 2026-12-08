@@ -1,0 +1,45 @@
+{
+  "runAt": "2026-12-04T05:38:19.788Z",
+  "results": [
+    {
+      "name": "1440: landing credit",
+      "pass": true
+    },
+    {
+      "name": "1440: login credit",
+      "pass": true
+    },
+    {
+      "name": "1440: app credit and phone-clearance contract",
+      "pass": true
+    },
+    {
+      "name": "1440: shared-report credit",
+      "pass": true
+    },
+    {
+      "name": "1440: 404 credit",
+      "pass": true
+    },
+    {
+      "name": "390: landing credit",
+      "pass": true
+    },
+    {
+      "name": "390: login credit",
+      "pass": true
+    },
+    {
+      "name": "390: app credit and phone-clearance contract",
+      "pass": true
+    },
+    {
+      "name": "390: shared-report credit",
+      "pass": true
+    },
+    {
+      "name": "390: 404 credit",
+      "pass": true
+    }
+  ]
+}

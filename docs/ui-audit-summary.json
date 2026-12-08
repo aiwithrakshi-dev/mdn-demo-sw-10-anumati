@@ -1,0 +1,43 @@
+{
+  "captures": 364,
+  "routes": 26,
+  "viewports": [
+    [
+      360,
+      740
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1280,
+      800
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "pageOverflow": 0,
+  "horizontalSpillCases": 0,
+  "pageErrorCases": 0,
+  "axeViolationCases": 0,
+  "scope": "Implemented populated routes only: document overflow, horizontal candidates, page errors, selected WCAG axe tags. Not the full Section 13 audit."
+}

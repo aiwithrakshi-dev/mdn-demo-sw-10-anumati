@@ -1,0 +1,273 @@
+{
+  "runAt": "2026-12-04T05:29:12.205Z",
+  "results": [
+    {
+      "name": "responsive/reduced-motion",
+      "width": 360,
+      "height": 740,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1280,
+      "height": 800,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 360,
+      "height": 740,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1280,
+      "height": 800,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "responsive/reduced-motion",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "info": {
+        "duration": 30.037,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "controls": true,
+        "inline": true,
+        "src": "http://localhost:3000/videos/anumati-workflow-30s.mp4"
+      },
+      "errors": [],
+      "axe": []
+    },
+    {
+      "name": "autoplay/manual pause persistence/keyboard and pointer chapter seek/captions/loop/offscreen pause",
+      "width": 1440,
+      "height": 900,
+      "pass": true
+    },
+    {
+      "name": "autoplay/manual pause persistence/keyboard and pointer chapter seek/captions/loop/offscreen pause",
+      "width": 390,
+      "height": 844,
+      "pass": true
+    },
+    {
+      "name": "reduced-motion manual play and transcript",
+      "pass": true
+    },
+    {
+      "name": "media-error fallback with direct link and disabled seek controls",
+      "pass": true
+    },
+    {
+      "name": "narration opt-in/native mute synchronization/internal full-tour seek",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "name": "narration opt-in/native mute synchronization/internal full-tour seek",
+      "width": 390,
+      "pass": true
+    }
+  ]
+}

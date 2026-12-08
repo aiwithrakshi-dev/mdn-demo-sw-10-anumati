@@ -1,0 +1,66 @@
+/* Designed and developed by MyDesignNexus — https://www.mydesignnexus.in/ */
+
+:root {
+  --paper: #f6f4ee;
+  --surface: #ffffff;
+  --surface-2: #eeebe3;
+  --line: #dedad0;
+  --ink: #1a1a17;
+  --ink-2: #5c5a53;
+  --primary: #2442a8;
+  --primary-wash: #e6ebf8;
+  --on-primary: #ffffff;
+  --pass: #2f7a3e;
+  --warn: #9a6200;
+  --fail: #b4321f;
+  --needs: #4f5b73;
+  --fail-wash: #fbeee9;
+  --pass-wash: #edf4ec;
+  --warn-wash: #faf3e4;
+  --font-ui: "Archivo", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --text-display: clamp(40px, 4vw, 56px);
+  --text-h1: 28px;
+  --text-h2: 21px;
+  --text-h3: 17px;
+  --text-body: 15px;
+  --text-sm: 13px;
+  --text-label: 12px;
+  --text-figure: 40px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-14: 56px;
+  --space-20: 80px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-1: 0 2px 3px -1px #0000001a, 0 1px 0 #191c2105, 0 0 0 1px #191c2114;
+  --shadow-2:
+    0 1px 1px #0000000f, 0 6px 12px -3px #0000000f, 0 24px 24px -12px #0000000f;
+  --shadow-lift: 0 12px 24px #0000001a;
+  --sidebar-width: 224px;
+}
+.dark {
+  --paper: #101113;
+  --surface: #18191c;
+  --surface-2: #202226;
+  --line: #2e3035;
+  --ink: #ecebe7;
+  --ink-2: #a9a7a0;
+  --primary: #8fa6f5;
+  --primary-wash: #1b2440;
+  --on-primary: #0b1433;
+  --pass: #6ccb82;
+  --warn: #e9b35a;
+  --fail: #f2826e;
+  --needs: #a3aec6;
+  --fail-wash: #30211e;
+  --pass-wash: #1d2b21;
+  --warn-wash: #30291d;
+}
